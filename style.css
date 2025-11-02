@@ -1,0 +1,72 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+.calculator-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px; /* 幅を少し広げました */
+}
+
+h1 {
+    color: #5d4037; /* ダークブラウン */
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+p {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.input-group {
+    margin: 20px 0;
+    text-align: left;
+}
+
+#laps {
+    width: calc(100% - 24px);
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1.2em;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 25px 0;
+}
+
+h2 {
+    color: #333;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+}
+
+.result-area {
+    text-align: left;
+}
+
+.result-item {
+    padding: 10px 0;
+}
+
+.result-value {
+    font-size: 1.8em !important; /* HTMLのインラインスタイルを上書き */
+    font-weight: bold;
+    margin-top: 5px;
+}

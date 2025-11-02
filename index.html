@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 刀剣乱舞 周回シミュレーター</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSSはstyle.cssに記述しますが、ここでは表示用に追加の調整 */
+        .result-item {
+            margin-bottom: 10px;
+            padding: 5px;
+            border-bottom: 1px dashed #ccc;
+        }
+        .result-label {
+            font-weight: bold;
+            color: #5d4037; /* 刀剣乱舞に合わせた色合い */
+        }
+        .result-value {
+            font-size: 1.5em;
+            color: #ff6f00; /* 目立つオレンジ色 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1>🌸 刀剣乱舞 周回シミュレーター</h1>
+        <p>（設定：1周につき 3分58秒 / 審神者経験値 3,800Exp / 隊長経験値 23,115Exp）</p>
+
+        <div class="input-group">
+            <label for="laps">周回回数:</label>
+            <input type="number" id="laps" value="1" min="1" placeholder="周回回数" aria-label="周回回数" required>
+        </div>
+
+        <hr>
+
+        <h2>計算結果</h2>
+
+        <div class="result-area">
+            <div class="result-item">
+                <p class="result-label">⏰ 合計所要時間 (目安):</p>
+                <p id="time_result" class="result-value">0時間 0分 0秒</p>
+            </div>
+
+            <div class="result-item">
+                <p class="result-label">✨ 審神者経験値 (合計):</p>
+                <p id="saniwa_exp_result" class="result-value">0 Exp</p>
+            </div>
+
+            <div class="result-item">
+                <p class="result-label">⚔️ 隊長獲得経験値 (合計):</p>
+                <p id="captain_exp_result" class="result-value">0 Exp</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
